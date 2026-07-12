@@ -9,7 +9,9 @@
 <br/>
 
 <h1 align="center">👋 Hello! Welcome to my GitHub Profile</h1>
-<p align="center">My name is <b>Gustavo Corrêa</b> and I'm a <b>Computer Engineer</b> from Brazil.</p>
+
+<p align="center">My name is <b>Gustavo</b>. I'm a <b>Computer Engineering Student</b>, <b>COO</b>, and co-founder of <a href="https://github.com/WizeCode"><b>WizeCode</b></a>.</p>
+<p align="center">As a full-stack developer specializing in front-end development, I create websites, applications, and automations.</p>
 
 <br/>
 
