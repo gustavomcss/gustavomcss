@@ -16,7 +16,7 @@
 <br/>
 
 <h2 align="center">⚙️ Tech & Tools Stack</h2>
-<p align="center">
+<div align="center">
   <img src="https://img.shields.io/badge/javascript-202020?style=for-the-badge&logo=javascript&logoColor=A0A0A0" alt="JavaScript" />
   <img src="https://img.shields.io/badge/typescript-202020?style=for-the-badge&logo=typescript&logoColor=A0A0A0" alt="TypeScript" />
   <img src="https://img.shields.io/badge/python-202020?style=for-the-badge&logo=python&logoColor=A0A0A0" alt="Python" />
@@ -57,19 +57,13 @@
   <img src="https://img.shields.io/badge/arduino-202020?style=for-the-badge&logo=arduino&logoColor=A0A0A0" alt="Arduino" />
   <!-- <img src="https://img.shields.io/badge/PIC%20Microcontrollers-202020?style=for-the-badge&logo=microchip&logoColor=A0A0A0" alt="PIC Microcontrollers" /> -->
   <img src="https://img.shields.io/badge/octave-202020?style=for-the-badge&logo=octave&logoColor=A0A0A0" alt="Octave" />
-</p>
+</div>
 
 <br/>
 
 <h2 align="center">🤝 Connect & Contact!</h2>
-<p align="center">
-  <a href="https://linkedin.com/in/gustavomcss" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-202020?style=for-the-badge" alt="LinkedIn" />
-  </a>
-  <a href="mailto:gustavo@wizecode.com.br" target="_blank">
-    <img src="https://img.shields.io/badge/Email-202020?style=for-the-badge" alt="Email" />
-  </a>
-  <a href="tel:5534998894555" target="_blank">
-    <img src="https://img.shields.io/badge/Phone-202020?style=for-the-badge" alt="Phone" />
-  </a>
-</p>
+<div align="center">
+  <a href="https://linkedin.com/in/gustavomcss" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-202020?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:ecfgustavo@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-202020?style=for-the-badge" alt="Email" /></a>
+  <a href="https://wa.me/5534998894555" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-202020?style=for-the-badge" alt="WhatsApp" /></a>
+</div>
