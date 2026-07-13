@@ -23,9 +23,9 @@
   <img src="https://img.shields.io/badge/c-202020?style=for-the-badge&logo=c&logoColor=A0A0A0" alt="C" />
 
   <img src="https://img.shields.io/badge/arduino-202020?style=for-the-badge&logo=arduino&logoColor=A0A0A0" alt="Arduino" />
-  <!-- <img src="https://img.shields.io/badge/PIC%20Microcontrollers-202020?style=for-the-badge&logo=microchip" alt="PIC Microcontrollers" /> -->
+  <img src="https://img.shields.io/badge/PIC%20Microcontrollers-202020?style=for-the-badge&logo=platformio&logoColor=A0A0A0" alt="PIC Microcontrollers" />
 
-  <!-- <img src="https://img.shields.io/badge/power%20bi-202020?style=for-the-badge&logo=powerbi" alt="Power BI" /> -->
+  <img src="https://img.shields.io/badge/power%20bi-202020?style=for-the-badge&logo=googleanalytics&logoColor=A0A0A0" alt="Power BI" />
   <img src="https://img.shields.io/badge/looker%20studio-202020?style=for-the-badge&logo=looker&logoColor=A0A0A0" alt="Looker Studio" />
   <img src="https://img.shields.io/badge/octave-202020?style=for-the-badge&logo=octave&logoColor=A0A0A0" alt="Octave" />
 
